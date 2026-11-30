@@ -1,5 +1,5 @@
 The incus plugin allows building containers for incus, by starting an incus container,
-running provisioners within this container, then saveing the container
+running provisioners within this container, then saving the container
 as an incus image.
 
 ### Installation
